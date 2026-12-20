@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnLoop | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="brand">
+      <img src="images/logo.svg" alt="LearnLoop logo: an open book inside a hexagon" width="56" height="56">
+      <div>
+        <h1>LearnLoop</h1>
+        <p>Learn. Practise. Repeat.</p>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#media">Video &amp; Audio</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="layout">
+
+    <main>
+
+      <section id="home" class="hero">
+        <div class="hero-text">
+          <h2>Everything you need to study smarter, in one place</h2>
+          <p>LearnLoop gives first-year computing students free access to course notes, practice exercises, video tutorials and podcasts. Pick a subject, follow the guided path and track your progress week by week.</p>
+          <ul class="tag-list">
+            <li>Free notes</li>
+            <li>Video lessons</li>
+            <li>Practice sets</li>
+            <li>Audio revision</li>
+          </ul>
+          <a class="btn" href="#courses">Browse courses</a>
+        </div>
+        <figure>
+          <img src="images/hero-library.svg" alt="Illustration of a bookshelf with colourful books and a graduation cap">
+          <figcaption>Figure 1: Our digital library brings every subject onto one shelf.</figcaption>
+        </figure>
+      </section>
+
+      <section id="courses">
+        <h2>Featured Courses</h2>
+        <p class="section-intro">Each course contains weekly notes, exercises and a short quiz.</p>
+
+        <div class="card-grid">
+          <article class="card featured">
+            <img src="images/course-web.svg" alt="Browser window showing HTML code">
+            <div class="card-body">
+              <h3>Web Development Fundamentals</h3>
+              <p>Build real pages with HTML5 and CSS3. Learn semantic markup, Flexbox, Grid and responsive design, finishing with a deployed portfolio site.</p>
+              <ul class="meta">
+                <li>Level: Beginner</li>
+                <li>12 weeks</li>
+                <li>36 lessons</li>
+              </ul>
+              <a href="#resources">View course materials</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-java.svg" alt="Steaming coffee cup with curly braces, representing Java">
+            <div class="card-body">
+              <h3>Java Programming</h3>
+              <p>Variables, loops, classes and objects, explained step by step.</p>
+              <ul class="meta"><li>Beginner</li><li>10 weeks</li></ul>
+              <a href="#resources">View course materials</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-data.svg" alt="Bar chart with a rising line graph">
+            <div class="card-body">
+              <h3>Data Analysis with Python</h3>
+              <p>Clean, explore and visualise data using Pandas and Matplotlib.</p>
+              <ul class="meta"><li>Intermediate</li><li>8 weeks</li></ul>
+              <a href="#resources">View course materials</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-math.svg" alt="Mathematical symbols: sigma, integral, pi and a circle equation">
+            <div class="card-body">
+              <h3>Computational Mathematics</h3>
+              <p>Matrices, probability and calculus for computing students.</p>
+              <ul class="meta"><li>Beginner</li><li>10 weeks</li></ul>
+              <a href="#resources">View course materials</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/course-ai.svg" alt="Diagram of a neural network with connected nodes">
+            <div class="card-body">
+              <h3>Intro to Machine Learning</h3>
+              <p>Build kNN and linear models from scratch and understand how they learn.</p>
+              <ul class="meta"><li>Intermediate</li><li>9 weeks</li></ul>
+              <a href="#resources">View course materials</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="resources">
+        <h2>Study Resources</h2>
+        <div class="resource-row">
+          <article class="resource">
+            <h3>Downloadable Notes</h3>
+            <ul>
+              <li><a href="#resources">HTML &amp; CSS cheat sheet (PDF)</a></li>
+              <li><a href="#resources">Java syntax quick guide (PDF)</a></li>
+              <li><a href="#resources">Python for data: Pandas reference</a></li>
+              <li><a href="#resources">Matrix operations summary</a></li>
+            </ul>
+          </article>
+          <article class="resource">
+            <h3>Practice &amp; Quizzes</h3>
+            <ol>
+              <li><a href="#resources">Week 1: Page structure quiz</a></li>
+              <li><a href="#resources">Week 2: Flexbox challenge</a></li>
+              <li><a href="#resources">Week 3: CSS Grid challenge</a></li>
+              <li><a href="#resources">Week 4: Responsive design test</a></li>
+            </ol>
+          </article>
+          <article class="resource">
+            <h3>External Learning Links</h3>
+            <ul>
+              <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a></li>
+              <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener">W3Schools tutorials</a></li>
+              <li><a href="https://docs.python.org/3/" target="_blank" rel="noopener">Python documentation</a></li>
+              <li><a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Khan Academy</a></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="media">
+        <h2>Video Tutorials &amp; Audio Revision</h2>
+        <div class="media-grid">
+          <article class="media-box">
+            <h3>Video: How a web page is built</h3>
+            <figure>
+              <video controls preload="metadata" width="640">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg">
+                Your browser does not support the video element.
+              </video>
+              <figcaption>Figure 2: Sample tutorial video. Replace it with your own lecture recording.</figcaption>
+            </figure>
+          </article>
+
+          <article class="media-box">
+            <h3>Audio: Revision podcast, Episode 1</h3>
+            <p>Listen to a five-minute recap of this week's key ideas while you travel.</p>
+            <audio controls preload="metadata">
+              <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+              <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+            <ul class="meta">
+              <li>Duration: 5 min</li>
+              <li>Topic: Revision</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="announcements">
+        <h2>Announcements</h2>
+        <article class="notice">
+          <h3>New: Machine Learning lab sheets released</h3>
+          <p>The kNN worksheet and dataset are now available. Submit your notebook before the deadline listed in the sidebar.</p>
+        </article>
+        <article class="notice">
+          <h3>Library hours extended</h3>
+          <p>The study room is open until 8 PM on weekdays during assessment weeks.</p>
+        </article>
+        <article class="notice">
+          <h3>Peer study groups</h3>
+          <p>Join a weekly group session to discuss problems with classmates and tutors.</p>
+        </article>
+      </section>
+
+    </main>
+
+    <aside class="sidebar" aria-label="Secondary information">
+      <section class="widget">
+        <h2>Upcoming Deadlines</h2>
+        <ul>
+          <li><strong>Week 2:</strong> Flexbox exercise</li>
+          <li><strong>Week 4:</strong> Java quiz</li>
+          <li><strong>Week 6:</strong> kNN worksheet</li>
+          <li><strong>Week 8:</strong> Portfolio site</li>
+        </ul>
+      </section>
+
+      <section class="widget">
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#courses">All courses</a></li>
+          <li><a href="#resources">Download notes</a></li>
+          <li><a href="#media">Watch tutorials</a></li>
+          <li><a href="#contact">Ask a tutor</a></li>
+        </ul>
+      </section>
+
+      <section class="widget">
+        <h2>Study Tips</h2>
+        <ol>
+          <li>Study in 25-minute focused blocks.</li>
+          <li>Practise code, don't only read it.</li>
+          <li>Review notes within 24 hours.</li>
+          <li>Teach a concept to a friend.</li>
+        </ol>
+      </section>
+    </aside>
+
+  </div>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-grid">
+      <section>
+        <h2>LearnLoop</h2>
+        <p>A free learning resource platform built for students.</p>
+      </section>
+      <section>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#media">Media</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <ul>
+          <li>Email: support@learnloop.example</li>
+          <li>Kathmandu, Nepal</li>
+          <li>Sun to Fri, 9 AM to 5 PM</li>
+        </ul>
+      </section>
+    </div>
+    <p class="copyright">&copy; 2026 LearnLoop. Built for the Week 1 Workshop. <a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
